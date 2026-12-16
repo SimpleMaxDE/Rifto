@@ -1,125 +1,17 @@
 {
   "patch": "CN Live",
-  "lastUpdated": "2026-12-15 17:05",
+  "lastUpdated": "2026-12-16 08:10",
   "source": "Tencent hero_list.js (WR list + icons) + hero_rank_list_v2 (CN stats)",
   "champions": [
     {
-      "hero_id": "10012",
-      "name": "Orianna",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10012.png",
+      "hero_id": "10046",
+      "name": "Teemo",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10046.png",
       "stats": {
         "CN": {
-          "win": 55.48,
-          "pick": 7.73,
-          "ban": 1.12
-        }
-      }
-    },
-    {
-      "hero_id": "10144",
-      "name": "Viktor",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10144.png",
-      "stats": {
-        "CN": {
-          "win": 54.74,
-          "pick": 5.06,
-          "ban": 2.66
-        }
-      }
-    },
-    {
-      "hero_id": "10024",
-      "name": "Syndra",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10024.png",
-      "stats": {
-        "CN": {
-          "win": 53.89,
-          "pick": 8.19,
-          "ban": 44.22
-        }
-      }
-    },
-    {
-      "hero_id": "10103",
-      "name": "Kassadin",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10103.png",
-      "stats": {
-        "CN": {
-          "win": 53.46,
-          "pick": 3.1,
-          "ban": 1.85
-        }
-      }
-    },
-    {
-      "hero_id": "10025",
-      "name": "Twisted Fate",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10025.png",
-      "stats": {
-        "CN": {
-          "win": 53.42,
-          "pick": 8.18,
-          "ban": 2.19
-        }
-      }
-    },
-    {
-      "hero_id": "10090",
-      "name": "Vladimir",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10090.png",
-      "stats": {
-        "CN": {
-          "win": 53.07,
-          "pick": 5.19,
-          "ban": 5.27
-        }
-      }
-    },
-    {
-      "hero_id": "10099",
-      "name": "Galio",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10099.png",
-      "stats": {
-        "CN": {
-          "win": 52.99,
-          "pick": 10.87,
-          "ban": 6.09
-        }
-      }
-    },
-    {
-      "hero_id": "10119",
-      "name": "Brand",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10119.png",
-      "stats": {
-        "CN": {
-          "win": 52.4,
-          "pick": 9.67,
-          "ban": 16.94
-        }
-      }
-    },
-    {
-      "hero_id": "10101",
-      "name": "Jayce",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10101.png",
-      "stats": {
-        "CN": {
-          "win": 52.29,
-          "pick": 5.02,
-          "ban": 10.47
-        }
-      }
-    },
-    {
-      "hero_id": "10109",
-      "name": "Lissandra",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10109.png",
-      "stats": {
-        "CN": {
-          "win": 55.79,
-          "pick": 5.36,
-          "ban": 12.13
+          "win": 54.61,
+          "pick": 5.34,
+          "ban": 27.49
         }
       }
     },
@@ -129,45 +21,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10063.png",
       "stats": {
         "CN": {
-          "win": 52.38,
-          "pick": 4.68,
-          "ban": 37.16
+          "win": 54.18,
+          "pick": 4.67,
+          "ban": 37.32
         }
       }
     },
     {
-      "hero_id": "10011",
-      "name": "Ekko",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10011.png",
+      "hero_id": "10144",
+      "name": "Viktor",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10144.png",
       "stats": {
         "CN": {
-          "win": 55.72,
-          "pick": 4.28,
-          "ban": 1.18
-        }
-      }
-    },
-    {
-      "hero_id": "10046",
-      "name": "Teemo",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10046.png",
-      "stats": {
-        "CN": {
-          "win": 52.74,
-          "pick": 5.31,
-          "ban": 27.32
-        }
-      }
-    },
-    {
-      "hero_id": "10041",
-      "name": "Kayle",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10041.png",
-      "stats": {
-        "CN": {
-          "win": 51.38,
-          "pick": 3.12,
-          "ban": 0.72
+          "win": 54.07,
+          "pick": 5.02,
+          "ban": 2.66
         }
       }
     },
@@ -177,33 +45,69 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10028.png",
       "stats": {
         "CN": {
-          "win": 52.15,
-          "pick": 7.09,
-          "ban": 44.78
+          "win": 53.59,
+          "pick": 7.04,
+          "ban": 45.19
         }
       }
     },
     {
-      "hero_id": "10039",
-      "name": "Zed",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10039.png",
+      "hero_id": "10024",
+      "name": "Syndra",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10024.png",
       "stats": {
         "CN": {
-          "win": 52.98,
-          "pick": 5.36,
-          "ban": 4.56
+          "win": 53.45,
+          "pick": 8.14,
+          "ban": 44.2
         }
       }
     },
     {
-      "hero_id": "10141",
-      "name": "Vex",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10141.png",
+      "hero_id": "10065",
+      "name": "Nasus",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10065.png",
       "stats": {
         "CN": {
-          "win": 50.78,
-          "pick": 2.19,
-          "ban": 1.28
+          "win": 53.25,
+          "pick": 12.03,
+          "ban": 4.71
+        }
+      }
+    },
+    {
+      "hero_id": "10119",
+      "name": "Brand",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10119.png",
+      "stats": {
+        "CN": {
+          "win": 52.8,
+          "pick": 9.7,
+          "ban": 17.09
+        }
+      }
+    },
+    {
+      "hero_id": "10099",
+      "name": "Galio",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10099.png",
+      "stats": {
+        "CN": {
+          "win": 52.7,
+          "pick": 10.85,
+          "ban": 6.13
+        }
+      }
+    },
+    {
+      "hero_id": "10012",
+      "name": "Orianna",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10012.png",
+      "stats": {
+        "CN": {
+          "win": 52.51,
+          "pick": 8.19,
+          "ban": 1.08
         }
       }
     },
@@ -213,93 +117,45 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10085.png",
       "stats": {
         "CN": {
-          "win": 51.22,
-          "pick": 4.05,
-          "ban": 4.86
+          "win": 52.0,
+          "pick": 4.11,
+          "ban": 4.96
         }
       }
     },
     {
-      "hero_id": "10087",
-      "name": "Ziggs",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10087.png",
+      "hero_id": "10039",
+      "name": "Zed",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10039.png",
       "stats": {
         "CN": {
-          "win": 50.13,
-          "pick": 6.25,
-          "ban": 4.93
+          "win": 55.2,
+          "pick": 5.37,
+          "ban": 4.73
         }
       }
     },
     {
-      "hero_id": "10061",
-      "name": "Kennen",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10061.png",
+      "hero_id": "10103",
+      "name": "Kassadin",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10103.png",
       "stats": {
         "CN": {
-          "win": 53.99,
-          "pick": 2.96,
-          "ban": 1.61
+          "win": 52.59,
+          "pick": 2.81,
+          "ban": 1.96
         }
       }
     },
     {
-      "hero_id": "10038",
-      "name": "Ahri",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10038.png",
+      "hero_id": "10025",
+      "name": "Twisted Fate",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10025.png",
       "stats": {
         "CN": {
-          "win": 51.1,
-          "pick": 7.86,
-          "ban": 1.29
-        }
-      }
-    },
-    {
-      "hero_id": "10122",
-      "name": "Veigar",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10122.png",
-      "stats": {
-        "CN": {
-          "win": 50.88,
-          "pick": 12.51,
-          "ban": 21.79
-        }
-      }
-    },
-    {
-      "hero_id": "10137",
-      "name": "Ryze",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10137.png",
-      "stats": {
-        "CN": {
-          "win": 49.59,
-          "pick": 2.69,
-          "ban": 2.03
-        }
-      }
-    },
-    {
-      "hero_id": "10014",
-      "name": "Zoe",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10014.png",
-      "stats": {
-        "CN": {
-          "win": 51.98,
-          "pick": 1.26,
-          "ban": 0.53
-        }
-      }
-    },
-    {
-      "hero_id": "10003",
-      "name": "Lux",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10003.png",
-      "stats": {
-        "CN": {
-          "win": 50.32,
-          "pick": 11.83,
-          "ban": 24.98
+          "win": 51.68,
+          "pick": 8.29,
+          "ban": 2.41
         }
       }
     },
@@ -309,57 +165,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10023.png",
       "stats": {
         "CN": {
-          "win": 50.33,
-          "pick": 7.25,
-          "ban": 2.61
-        }
-      }
-    },
-    {
-      "hero_id": "10031",
-      "name": "Akali",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10031.png",
-      "stats": {
-        "CN": {
-          "win": 51.28,
-          "pick": 6.67,
-          "ban": 4.94
-        }
-      }
-    },
-    {
-      "hero_id": "10037",
-      "name": "Yasuo",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10037.png",
-      "stats": {
-        "CN": {
-          "win": 48.83,
-          "pick": 13.41,
-          "ban": 14.46
-        }
-      }
-    },
-    {
-      "hero_id": "10095",
-      "name": "Katarina",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10095.png",
-      "stats": {
-        "CN": {
-          "win": 50.78,
-          "pick": 1.89,
-          "ban": 1.51
-        }
-      }
-    },
-    {
-      "hero_id": "10086",
-      "name": "Fizz",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10086.png",
-      "stats": {
-        "CN": {
-          "win": 51.79,
-          "pick": 5.07,
-          "ban": 15.39
+          "win": 51.62,
+          "pick": 7.22,
+          "ban": 2.6
         }
       }
     },
@@ -369,9 +177,213 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10126.png",
       "stats": {
         "CN": {
-          "win": 53.55,
+          "win": 52.03,
           "pick": 3.7,
-          "ban": 10.29
+          "ban": 10.59
+        }
+      }
+    },
+    {
+      "hero_id": "10109",
+      "name": "Lissandra",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10109.png",
+      "stats": {
+        "CN": {
+          "win": 55.27,
+          "pick": 5.62,
+          "ban": 12.42
+        }
+      }
+    },
+    {
+      "hero_id": "10095",
+      "name": "Katarina",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10095.png",
+      "stats": {
+        "CN": {
+          "win": 50.62,
+          "pick": 2.05,
+          "ban": 1.51
+        }
+      }
+    },
+    {
+      "hero_id": "10031",
+      "name": "Akali",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10031.png",
+      "stats": {
+        "CN": {
+          "win": 50.25,
+          "pick": 6.81,
+          "ban": 4.98
+        }
+      }
+    },
+    {
+      "hero_id": "10090",
+      "name": "Vladimir",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10090.png",
+      "stats": {
+        "CN": {
+          "win": 50.21,
+          "pick": 4.69,
+          "ban": 5.27
+        }
+      }
+    },
+    {
+      "hero_id": "10086",
+      "name": "Fizz",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10086.png",
+      "stats": {
+        "CN": {
+          "win": 53.09,
+          "pick": 5.27,
+          "ban": 15.18
+        }
+      }
+    },
+    {
+      "hero_id": "10101",
+      "name": "Jayce",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10101.png",
+      "stats": {
+        "CN": {
+          "win": 52.35,
+          "pick": 5.05,
+          "ban": 10.15
+        }
+      }
+    },
+    {
+      "hero_id": "10011",
+      "name": "Ekko",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10011.png",
+      "stats": {
+        "CN": {
+          "win": 52.3,
+          "pick": 4.28,
+          "ban": 1.1
+        }
+      }
+    },
+    {
+      "hero_id": "10061",
+      "name": "Kennen",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10061.png",
+      "stats": {
+        "CN": {
+          "win": 52.22,
+          "pick": 2.9,
+          "ban": 1.53
+        }
+      }
+    },
+    {
+      "hero_id": "10141",
+      "name": "Vex",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10141.png",
+      "stats": {
+        "CN": {
+          "win": 51.45,
+          "pick": 2.09,
+          "ban": 1.18
+        }
+      }
+    },
+    {
+      "hero_id": "10122",
+      "name": "Veigar",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10122.png",
+      "stats": {
+        "CN": {
+          "win": 50.76,
+          "pick": 12.44,
+          "ban": 21.84
+        }
+      }
+    },
+    {
+      "hero_id": "10038",
+      "name": "Ahri",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10038.png",
+      "stats": {
+        "CN": {
+          "win": 51.64,
+          "pick": 7.7,
+          "ban": 1.33
+        }
+      }
+    },
+    {
+      "hero_id": "10041",
+      "name": "Kayle",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10041.png",
+      "stats": {
+        "CN": {
+          "win": 50.25,
+          "pick": 3.17,
+          "ban": 0.8
+        }
+      }
+    },
+    {
+      "hero_id": "10087",
+      "name": "Ziggs",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10087.png",
+      "stats": {
+        "CN": {
+          "win": 49.03,
+          "pick": 6.16,
+          "ban": 4.82
+        }
+      }
+    },
+    {
+      "hero_id": "10137",
+      "name": "Ryze",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10137.png",
+      "stats": {
+        "CN": {
+          "win": 49.07,
+          "pick": 2.58,
+          "ban": 2.06
+        }
+      }
+    },
+    {
+      "hero_id": "10003",
+      "name": "Lux",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10003.png",
+      "stats": {
+        "CN": {
+          "win": 51.02,
+          "pick": 11.85,
+          "ban": 24.94
+        }
+      }
+    },
+    {
+      "hero_id": "10013",
+      "name": "Diana",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10013.png",
+      "stats": {
+        "CN": {
+          "win": 48.87,
+          "pick": 1.34,
+          "ban": 0.69
+        }
+      }
+    },
+    {
+      "hero_id": "10037",
+      "name": "Yasuo",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10037.png",
+      "stats": {
+        "CN": {
+          "win": 48.43,
+          "pick": 13.46,
+          "ban": 14.16
         }
       }
     },
@@ -381,45 +393,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10069.png",
       "stats": {
         "CN": {
-          "win": 50.86,
-          "pick": 5.54,
-          "ban": 8.69
-        }
-      }
-    },
-    {
-      "hero_id": "10034",
-      "name": "Seraphine",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10034.png",
-      "stats": {
-        "CN": {
-          "win": 49.86,
-          "pick": 13.61,
-          "ban": 6.07
-        }
-      }
-    },
-    {
-      "hero_id": "10094",
-      "name": "Irelia",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10094.png",
-      "stats": {
-        "CN": {
-          "win": 50.38,
-          "pick": 1.91,
-          "ban": 1.83
-        }
-      }
-    },
-    {
-      "hero_id": "10127",
-      "name": "Heimerdinger",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10127.png",
-      "stats": {
-        "CN": {
-          "win": 52.39,
-          "pick": 2.78,
-          "ban": 3.98
+          "win": 50.44,
+          "pick": 5.56,
+          "ban": 8.33
         }
       }
     },
@@ -429,21 +405,45 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10036.png",
       "stats": {
         "CN": {
-          "win": 51.52,
-          "pick": 2.87,
-          "ban": 0.64
+          "win": 53.83,
+          "pick": 2.8,
+          "ban": 0.6
         }
       }
     },
     {
-      "hero_id": "10138",
-      "name": "Smolder",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10138.png",
+      "hero_id": "10094",
+      "name": "Irelia",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10094.png",
       "stats": {
         "CN": {
-          "win": 55.19,
-          "pick": 15.74,
-          "ban": 16.92
+          "win": 50.09,
+          "pick": 1.92,
+          "ban": 1.84
+        }
+      }
+    },
+    {
+      "hero_id": "10127",
+      "name": "Heimerdinger",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10127.png",
+      "stats": {
+        "CN": {
+          "win": 48.72,
+          "pick": 2.83,
+          "ban": 3.74
+        }
+      }
+    },
+    {
+      "hero_id": "10034",
+      "name": "Seraphine",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10034.png",
+      "stats": {
+        "CN": {
+          "win": 49.65,
+          "pick": 13.12,
+          "ban": 5.9
         }
       }
     },
@@ -453,45 +453,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10118.png",
       "stats": {
         "CN": {
-          "win": 56.06,
-          "pick": 2.38,
-          "ban": 0.93
+          "win": 57.71,
+          "pick": 2.36,
+          "ban": 0.9
         }
       }
     },
     {
-      "hero_id": "10010",
-      "name": "Vayne",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10010.png",
+      "hero_id": "10138",
+      "name": "Smolder",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10138.png",
       "stats": {
         "CN": {
-          "win": 54.26,
-          "pick": 6.2,
-          "ban": 11.4
-        }
-      }
-    },
-    {
-      "hero_id": "10134",
-      "name": "Kalista",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10134.png",
-      "stats": {
-        "CN": {
-          "win": 53.26,
-          "pick": 8.1,
-          "ban": 15.18
-        }
-      }
-    },
-    {
-      "hero_id": "10083",
-      "name": "Malphite",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10083.png",
-      "stats": {
-        "CN": {
-          "win": 53.14,
-          "pick": 10.04,
-          "ban": 34.0
+          "win": 54.81,
+          "pick": 15.58,
+          "ban": 17.33
         }
       }
     },
@@ -501,21 +477,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10040.png",
       "stats": {
         "CN": {
-          "win": 52.87,
-          "pick": 4.76,
-          "ban": 1.91
+          "win": 53.31,
+          "pick": 4.83,
+          "ban": 1.8
         }
       }
     },
     {
-      "hero_id": "10125",
-      "name": "Sion",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10125.png",
+      "hero_id": "10134",
+      "name": "Kalista",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10134.png",
       "stats": {
         "CN": {
-          "win": 52.48,
-          "pick": 2.68,
-          "ban": 0.37
+          "win": 53.28,
+          "pick": 8.21,
+          "ban": 15.2
         }
       }
     },
@@ -525,9 +501,33 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10068.png",
       "stats": {
         "CN": {
-          "win": 51.77,
-          "pick": 9.13,
-          "ban": 2.54
+          "win": 55.68,
+          "pick": 8.92,
+          "ban": 2.39
+        }
+      }
+    },
+    {
+      "hero_id": "10010",
+      "name": "Vayne",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10010.png",
+      "stats": {
+        "CN": {
+          "win": 51.75,
+          "pick": 6.28,
+          "ban": 11.53
+        }
+      }
+    },
+    {
+      "hero_id": "10055",
+      "name": "Camille",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10055.png",
+      "stats": {
+        "CN": {
+          "win": 51.6,
+          "pick": 4.75,
+          "ban": 0.37
         }
       }
     },
@@ -537,9 +537,33 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10071.png",
       "stats": {
         "CN": {
-          "win": 51.73,
-          "pick": 19.1,
-          "ban": 16.34
+          "win": 53.05,
+          "pick": 18.83,
+          "ban": 16.78
+        }
+      }
+    },
+    {
+      "hero_id": "10106",
+      "name": "Olaf",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10106.png",
+      "stats": {
+        "CN": {
+          "win": 53.04,
+          "pick": 1.62,
+          "ban": 2.19
+        }
+      }
+    },
+    {
+      "hero_id": "10078",
+      "name": "Gnar",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10078.png",
+      "stats": {
+        "CN": {
+          "win": 51.13,
+          "pick": 3.9,
+          "ban": 0.79
         }
       }
     },
@@ -549,21 +573,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10032.png",
       "stats": {
         "CN": {
-          "win": 51.49,
-          "pick": 4.65,
-          "ban": 1.26
+          "win": 51.1,
+          "pick": 4.55,
+          "ban": 1.16
         }
       }
     },
     {
-      "hero_id": "10062",
-      "name": "Dr. Mundo",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10062.png",
+      "hero_id": "10002",
+      "name": "Aatrox",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10002.png",
       "stats": {
         "CN": {
-          "win": 51.72,
-          "pick": 6.09,
-          "ban": 4.29
+          "win": 51.65,
+          "pick": 9.64,
+          "ban": 19.81
         }
       }
     },
@@ -574,20 +598,8 @@
       "stats": {
         "CN": {
           "win": 51.23,
-          "pick": 16.0,
-          "ban": 4.04
-        }
-      }
-    },
-    {
-      "hero_id": "10106",
-      "name": "Olaf",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10106.png",
-      "stats": {
-        "CN": {
-          "win": 52.74,
-          "pick": 1.6,
-          "ban": 1.95
+          "pick": 16.35,
+          "ban": 4.02
         }
       }
     },
@@ -597,45 +609,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10082.png",
       "stats": {
         "CN": {
-          "win": 53.2,
-          "pick": 4.22,
-          "ban": 3.74
-        }
-      }
-    },
-    {
-      "hero_id": "10054",
-      "name": "Gwen",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10054.png",
-      "stats": {
-        "CN": {
-          "win": 53.04,
-          "pick": 4.1,
-          "ban": 6.62
-        }
-      }
-    },
-    {
-      "hero_id": "10055",
-      "name": "Camille",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10055.png",
-      "stats": {
-        "CN": {
-          "win": 50.37,
-          "pick": 4.79,
-          "ban": 0.36
-        }
-      }
-    },
-    {
-      "hero_id": "10035",
-      "name": "Mordekaiser",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10035.png",
-      "stats": {
-        "CN": {
-          "win": 51.49,
-          "pick": 12.96,
-          "ban": 37.94
+          "win": 51.46,
+          "pick": 4.16,
+          "ban": 3.86
         }
       }
     },
@@ -645,81 +621,45 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10058.png",
       "stats": {
         "CN": {
-          "win": 50.13,
-          "pick": 6.66,
-          "ban": 11.37
+          "win": 50.95,
+          "pick": 6.84,
+          "ban": 11.25
         }
       }
     },
     {
-      "hero_id": "10078",
-      "name": "Gnar",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10078.png",
+      "hero_id": "10054",
+      "name": "Gwen",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10054.png",
       "stats": {
         "CN": {
-          "win": 50.91,
-          "pick": 3.84,
-          "ban": 0.82
+          "win": 52.38,
+          "pick": 3.98,
+          "ban": 6.78
         }
       }
     },
     {
-      "hero_id": "10002",
-      "name": "Aatrox",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10002.png",
+      "hero_id": "10035",
+      "name": "Mordekaiser",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10035.png",
       "stats": {
         "CN": {
-          "win": 51.15,
-          "pick": 9.41,
-          "ban": 20.12
+          "win": 51.53,
+          "pick": 12.96,
+          "ban": 38.01
         }
       }
     },
     {
-      "hero_id": "10092",
-      "name": "Riven",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10092.png",
+      "hero_id": "10062",
+      "name": "Dr. Mundo",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10062.png",
       "stats": {
         "CN": {
-          "win": 51.0,
-          "pick": 2.95,
-          "ban": 1.63
-        }
-      }
-    },
-    {
-      "hero_id": "10140",
-      "name": "Rumble",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10140.png",
-      "stats": {
-        "CN": {
-          "win": 49.88,
-          "pick": 1.71,
-          "ban": 0.66
-        }
-      }
-    },
-    {
-      "hero_id": "10121",
-      "name": "Renekton",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10121.png",
-      "stats": {
-        "CN": {
-          "win": 49.25,
-          "pick": 4.85,
-          "ban": 2.14
-        }
-      }
-    },
-    {
-      "hero_id": "10065",
-      "name": "Nasus",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10065.png",
-      "stats": {
-        "CN": {
-          "win": 50.67,
-          "pick": 11.86,
-          "ban": 4.42
+          "win": 51.7,
+          "pick": 6.09,
+          "ban": 4.3
         }
       }
     },
@@ -729,21 +669,69 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10102.png",
       "stats": {
         "CN": {
-          "win": 48.71,
-          "pick": 3.79,
-          "ban": 2.42
+          "win": 49.54,
+          "pick": 3.86,
+          "ban": 2.48
         }
       }
     },
     {
-      "hero_id": "10015",
-      "name": "Tryndamere",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10015.png",
+      "hero_id": "10092",
+      "name": "Riven",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10092.png",
       "stats": {
         "CN": {
-          "win": 49.28,
-          "pick": 9.44,
-          "ban": 27.48
+          "win": 51.15,
+          "pick": 2.9,
+          "ban": 1.73
+        }
+      }
+    },
+    {
+      "hero_id": "10125",
+      "name": "Sion",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10125.png",
+      "stats": {
+        "CN": {
+          "win": 49.33,
+          "pick": 2.66,
+          "ban": 0.41
+        }
+      }
+    },
+    {
+      "hero_id": "10083",
+      "name": "Malphite",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10083.png",
+      "stats": {
+        "CN": {
+          "win": 51.61,
+          "pick": 10.24,
+          "ban": 33.65
+        }
+      }
+    },
+    {
+      "hero_id": "10140",
+      "name": "Rumble",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10140.png",
+      "stats": {
+        "CN": {
+          "win": 51.1,
+          "pick": 1.8,
+          "ban": 0.57
+        }
+      }
+    },
+    {
+      "hero_id": "10121",
+      "name": "Renekton",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10121.png",
+      "stats": {
+        "CN": {
+          "win": 49.68,
+          "pick": 4.79,
+          "ban": 2.2
         }
       }
     },
@@ -753,81 +741,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10030.png",
       "stats": {
         "CN": {
-          "win": 51.68,
-          "pick": 6.57,
-          "ban": 4.5
+          "win": 50.74,
+          "pick": 6.5,
+          "ban": 4.29
         }
       }
     },
     {
-      "hero_id": "10051",
-      "name": "Xayah",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10051.png",
+      "hero_id": "10015",
+      "name": "Tryndamere",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10015.png",
       "stats": {
         "CN": {
-          "win": 53.88,
-          "pick": 6.66,
-          "ban": 0.75
-        }
-      }
-    },
-    {
-      "hero_id": "10053",
-      "name": "Twitch",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10053.png",
-      "stats": {
-        "CN": {
-          "win": 52.45,
-          "pick": 7.75,
-          "ban": 3.58
-        }
-      }
-    },
-    {
-      "hero_id": "10093",
-      "name": "Varus",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10093.png",
-      "stats": {
-        "CN": {
-          "win": 51.87,
-          "pick": 4.96,
-          "ban": 1.09
-        }
-      }
-    },
-    {
-      "hero_id": "10022",
-      "name": "Jhin",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10022.png",
-      "stats": {
-        "CN": {
-          "win": 51.43,
-          "pick": 13.8,
-          "ban": 1.19
-        }
-      }
-    },
-    {
-      "hero_id": "10079",
-      "name": "Ashe",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10079.png",
-      "stats": {
-        "CN": {
-          "win": 51.42,
-          "pick": 8.32,
-          "ban": 0.65
-        }
-      }
-    },
-    {
-      "hero_id": "10107",
-      "name": "Sivir",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10107.png",
-      "stats": {
-        "CN": {
-          "win": 51.67,
-          "pick": 9.51,
-          "ban": 0.33
+          "win": 49.94,
+          "pick": 9.28,
+          "ban": 28.27
         }
       }
     },
@@ -837,9 +765,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10104.png",
       "stats": {
         "CN": {
-          "win": 51.0,
-          "pick": 9.44,
-          "ban": 8.28
+          "win": 53.65,
+          "pick": 9.31,
+          "ban": 8.41
         }
       }
     },
@@ -849,93 +777,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10098.png",
       "stats": {
         "CN": {
-          "win": 51.69,
-          "pick": 21.86,
-          "ban": 3.19
+          "win": 51.89,
+          "pick": 22.62,
+          "ban": 3.49
         }
       }
     },
     {
-      "hero_id": "10026",
-      "name": "Kai'Sa",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10026.png",
+      "hero_id": "10051",
+      "name": "Xayah",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10051.png",
       "stats": {
         "CN": {
-          "win": 50.91,
-          "pick": 20.72,
-          "ban": 2.18
-        }
-      }
-    },
-    {
-      "hero_id": "10112",
-      "name": "Caitlyn",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10112.png",
-      "stats": {
-        "CN": {
-          "win": 50.65,
-          "pick": 19.6,
-          "ban": 6.12
-        }
-      }
-    },
-    {
-      "hero_id": "10042",
-      "name": "Lucian",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10042.png",
-      "stats": {
-        "CN": {
-          "win": 49.71,
-          "pick": 5.37,
-          "ban": 0.53
-        }
-      }
-    },
-    {
-      "hero_id": "10018",
-      "name": "Jinx",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10018.png",
-      "stats": {
-        "CN": {
-          "win": 49.51,
-          "pick": 12.04,
-          "ban": 2.32
-        }
-      }
-    },
-    {
-      "hero_id": "10066",
-      "name": "Miss Fortune",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10066.png",
-      "stats": {
-        "CN": {
-          "win": 50.14,
-          "pick": 16.9,
-          "ban": 2.38
-        }
-      }
-    },
-    {
-      "hero_id": "10045",
-      "name": "Tristana",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10045.png",
-      "stats": {
-        "CN": {
-          "win": 50.56,
-          "pick": 10.36,
-          "ban": 0.78
-        }
-      }
-    },
-    {
-      "hero_id": "10077",
-      "name": "Draven",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10077.png",
-      "stats": {
-        "CN": {
-          "win": 48.9,
-          "pick": 11.05,
-          "ban": 15.29
+          "win": 51.8,
+          "pick": 6.4,
+          "ban": 0.79
         }
       }
     },
@@ -945,9 +801,141 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10060.png",
       "stats": {
         "CN": {
-          "win": 52.74,
-          "pick": 3.1,
-          "ban": 0.11
+          "win": 51.62,
+          "pick": 3.2,
+          "ban": 0.12
+        }
+      }
+    },
+    {
+      "hero_id": "10022",
+      "name": "Jhin",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10022.png",
+      "stats": {
+        "CN": {
+          "win": 51.26,
+          "pick": 13.72,
+          "ban": 1.16
+        }
+      }
+    },
+    {
+      "hero_id": "10026",
+      "name": "Kai'Sa",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10026.png",
+      "stats": {
+        "CN": {
+          "win": 51.2,
+          "pick": 20.26,
+          "ban": 2.34
+        }
+      }
+    },
+    {
+      "hero_id": "10079",
+      "name": "Ashe",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10079.png",
+      "stats": {
+        "CN": {
+          "win": 51.88,
+          "pick": 8.49,
+          "ban": 0.71
+        }
+      }
+    },
+    {
+      "hero_id": "10093",
+      "name": "Varus",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10093.png",
+      "stats": {
+        "CN": {
+          "win": 51.02,
+          "pick": 5.01,
+          "ban": 1.08
+        }
+      }
+    },
+    {
+      "hero_id": "10112",
+      "name": "Caitlyn",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10112.png",
+      "stats": {
+        "CN": {
+          "win": 50.45,
+          "pick": 19.25,
+          "ban": 6.23
+        }
+      }
+    },
+    {
+      "hero_id": "10053",
+      "name": "Twitch",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10053.png",
+      "stats": {
+        "CN": {
+          "win": 50.4,
+          "pick": 7.7,
+          "ban": 3.58
+        }
+      }
+    },
+    {
+      "hero_id": "10107",
+      "name": "Sivir",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10107.png",
+      "stats": {
+        "CN": {
+          "win": 51.49,
+          "pick": 9.66,
+          "ban": 0.31
+        }
+      }
+    },
+    {
+      "hero_id": "10042",
+      "name": "Lucian",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10042.png",
+      "stats": {
+        "CN": {
+          "win": 49.93,
+          "pick": 5.23,
+          "ban": 0.44
+        }
+      }
+    },
+    {
+      "hero_id": "10045",
+      "name": "Tristana",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10045.png",
+      "stats": {
+        "CN": {
+          "win": 50.26,
+          "pick": 10.59,
+          "ban": 0.81
+        }
+      }
+    },
+    {
+      "hero_id": "10018",
+      "name": "Jinx",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10018.png",
+      "stats": {
+        "CN": {
+          "win": 49.61,
+          "pick": 12.04,
+          "ban": 2.29
+        }
+      }
+    },
+    {
+      "hero_id": "10066",
+      "name": "Miss Fortune",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10066.png",
+      "stats": {
+        "CN": {
+          "win": 49.96,
+          "pick": 16.74,
+          "ban": 2.47
         }
       }
     },
@@ -957,21 +945,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10067.png",
       "stats": {
         "CN": {
-          "win": 51.22,
-          "pick": 1.67,
-          "ban": 0.13
+          "win": 50.39,
+          "pick": 1.57,
+          "ban": 0.14
         }
       }
     },
     {
-      "hero_id": "10021",
-      "name": "Braum",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10021.png",
+      "hero_id": "10077",
+      "name": "Draven",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10077.png",
       "stats": {
         "CN": {
-          "win": 53.97,
-          "pick": 5.77,
-          "ban": 3.24
+          "win": 49.33,
+          "pick": 11.12,
+          "ban": 15.13
         }
       }
     },
@@ -981,45 +969,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10130.png",
       "stats": {
         "CN": {
-          "win": 53.18,
-          "pick": 17.35,
-          "ban": 19.16
-        }
-      }
-    },
-    {
-      "hero_id": "10097",
-      "name": "Soraka",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10097.png",
-      "stats": {
-        "CN": {
-          "win": 52.55,
-          "pick": 4.96,
-          "ban": 2.2
-        }
-      }
-    },
-    {
-      "hero_id": "10048",
-      "name": "Lulu",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10048.png",
-      "stats": {
-        "CN": {
-          "win": 52.29,
-          "pick": 13.67,
-          "ban": 20.22
-        }
-      }
-    },
-    {
-      "hero_id": "10007",
-      "name": "Karma",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10007.png",
-      "stats": {
-        "CN": {
-          "win": 52.14,
-          "pick": 7.49,
-          "ban": 0.63
+          "win": 53.6,
+          "pick": 17.53,
+          "ban": 18.96
         }
       }
     },
@@ -1029,45 +981,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10116.png",
       "stats": {
         "CN": {
-          "win": 52.0,
-          "pick": 3.3,
-          "ban": 1.5
+          "win": 53.18,
+          "pick": 3.26,
+          "ban": 1.45
         }
       }
     },
     {
-      "hero_id": "10044",
-      "name": "Leona",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10044.png",
+      "hero_id": "10021",
+      "name": "Braum",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10021.png",
       "stats": {
         "CN": {
-          "win": 51.42,
-          "pick": 11.36,
-          "ban": 10.19
-        }
-      }
-    },
-    {
-      "hero_id": "10132",
-      "name": "Nautilus",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10132.png",
-      "stats": {
-        "CN": {
-          "win": 50.83,
-          "pick": 14.8,
-          "ban": 8.29
-        }
-      }
-    },
-    {
-      "hero_id": "10052",
-      "name": "Rakan",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10052.png",
-      "stats": {
-        "CN": {
-          "win": 50.68,
-          "pick": 4.91,
-          "ban": 0.96
+          "win": 53.87,
+          "pick": 5.86,
+          "ban": 3.24
         }
       }
     },
@@ -1077,81 +1005,21 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10074.png",
       "stats": {
         "CN": {
-          "win": 51.18,
-          "pick": 5.67,
-          "ban": 1.25
+          "win": 51.88,
+          "pick": 5.78,
+          "ban": 1.16
         }
       }
     },
     {
-      "hero_id": "10033",
-      "name": "Blitzcrank",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10033.png",
+      "hero_id": "10007",
+      "name": "Karma",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10007.png",
       "stats": {
         "CN": {
-          "win": 50.51,
-          "pick": 10.05,
-          "ban": 8.25
-        }
-      }
-    },
-    {
-      "hero_id": "10123",
-      "name": "Senna",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10123.png",
-      "stats": {
-        "CN": {
-          "win": 51.44,
-          "pick": 6.5,
-          "ban": 2.53
-        }
-      }
-    },
-    {
-      "hero_id": "10047",
-      "name": "Sona",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10047.png",
-      "stats": {
-        "CN": {
-          "win": 53.49,
-          "pick": 6.55,
-          "ban": 0.86
-        }
-      }
-    },
-    {
-      "hero_id": "10020",
-      "name": "Yuumi",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10020.png",
-      "stats": {
-        "CN": {
-          "win": 49.29,
-          "pick": 9.29,
-          "ban": 39.97
-        }
-      }
-    },
-    {
-      "hero_id": "10091",
-      "name": "Nami",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10091.png",
-      "stats": {
-        "CN": {
-          "win": 51.56,
-          "pick": 5.58,
-          "ban": 0.63
-        }
-      }
-    },
-    {
-      "hero_id": "10124",
-      "name": "Pyke",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10124.png",
-      "stats": {
-        "CN": {
-          "win": 50.48,
-          "pick": 4.94,
-          "ban": 4.42
+          "win": 51.15,
+          "pick": 7.24,
+          "ban": 0.58
         }
       }
     },
@@ -1161,9 +1029,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10075.png",
       "stats": {
         "CN": {
-          "win": 51.45,
-          "pick": 3.44,
-          "ban": 0.47
+          "win": 51.15,
+          "pick": 3.5,
+          "ban": 0.44
         }
       }
     },
@@ -1173,9 +1041,129 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10081.png",
       "stats": {
         "CN": {
-          "win": 49.08,
-          "pick": 4.51,
-          "ban": 1.71
+          "win": 50.61,
+          "pick": 4.55,
+          "ban": 1.59
+        }
+      }
+    },
+    {
+      "hero_id": "10044",
+      "name": "Leona",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10044.png",
+      "stats": {
+        "CN": {
+          "win": 50.98,
+          "pick": 11.35,
+          "ban": 10.15
+        }
+      }
+    },
+    {
+      "hero_id": "10123",
+      "name": "Senna",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10123.png",
+      "stats": {
+        "CN": {
+          "win": 52.14,
+          "pick": 6.4,
+          "ban": 2.56
+        }
+      }
+    },
+    {
+      "hero_id": "10091",
+      "name": "Nami",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10091.png",
+      "stats": {
+        "CN": {
+          "win": 50.62,
+          "pick": 5.54,
+          "ban": 0.57
+        }
+      }
+    },
+    {
+      "hero_id": "10132",
+      "name": "Nautilus",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10132.png",
+      "stats": {
+        "CN": {
+          "win": 50.43,
+          "pick": 15.22,
+          "ban": 8.37
+        }
+      }
+    },
+    {
+      "hero_id": "10048",
+      "name": "Lulu",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10048.png",
+      "stats": {
+        "CN": {
+          "win": 50.68,
+          "pick": 13.35,
+          "ban": 19.92
+        }
+      }
+    },
+    {
+      "hero_id": "10097",
+      "name": "Soraka",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10097.png",
+      "stats": {
+        "CN": {
+          "win": 50.77,
+          "pick": 4.97,
+          "ban": 2.01
+        }
+      }
+    },
+    {
+      "hero_id": "10033",
+      "name": "Blitzcrank",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10033.png",
+      "stats": {
+        "CN": {
+          "win": 50.12,
+          "pick": 10.4,
+          "ban": 8.52
+        }
+      }
+    },
+    {
+      "hero_id": "10052",
+      "name": "Rakan",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10052.png",
+      "stats": {
+        "CN": {
+          "win": 52.43,
+          "pick": 4.89,
+          "ban": 1.06
+        }
+      }
+    },
+    {
+      "hero_id": "10136",
+      "name": "Ornn",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10136.png",
+      "stats": {
+        "CN": {
+          "win": 52.12,
+          "pick": 2.3,
+          "ban": 0.81
+        }
+      }
+    },
+    {
+      "hero_id": "10047",
+      "name": "Sona",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10047.png",
+      "stats": {
+        "CN": {
+          "win": 54.61,
+          "pick": 6.39,
+          "ban": 0.89
         }
       }
     },
@@ -1186,92 +1174,32 @@
       "stats": {
         "CN": {
           "win": 48.47,
-          "pick": 3.67,
-          "ban": 3.95
+          "pick": 3.53,
+          "ban": 3.96
         }
       }
     },
     {
-      "hero_id": "10136",
-      "name": "Ornn",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10136.png",
+      "hero_id": "10020",
+      "name": "Yuumi",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10020.png",
       "stats": {
         "CN": {
-          "win": 51.61,
-          "pick": 2.28,
-          "ban": 0.84
+          "win": 48.46,
+          "pick": 9.33,
+          "ban": 39.73
         }
       }
     },
     {
-      "hero_id": "10049",
-      "name": "Shyvana",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10049.png",
+      "hero_id": "10124",
+      "name": "Pyke",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10124.png",
       "stats": {
         "CN": {
-          "win": 55.19,
-          "pick": 8.38,
-          "ban": 2.13
-        }
-      }
-    },
-    {
-      "hero_id": "10128",
-      "name": "Talon",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10128.png",
-      "stats": {
-        "CN": {
-          "win": 54.58,
-          "pick": 4.63,
-          "ban": 4.59
-        }
-      }
-    },
-    {
-      "hero_id": "10064",
-      "name": "Rammus",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10064.png",
-      "stats": {
-        "CN": {
-          "win": 55.23,
-          "pick": 4.67,
-          "ban": 8.52
-        }
-      }
-    },
-    {
-      "hero_id": "10135",
-      "name": "Lillia",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10135.png",
-      "stats": {
-        "CN": {
-          "win": 54.05,
-          "pick": 2.79,
-          "ban": 0.89
-        }
-      }
-    },
-    {
-      "hero_id": "10004",
-      "name": "Amumu",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10004.png",
-      "stats": {
-        "CN": {
-          "win": 56.03,
-          "pick": 3.55,
-          "ban": 0.23
-        }
-      }
-    },
-    {
-      "hero_id": "10005",
-      "name": "Kayn",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10005.png",
-      "stats": {
-        "CN": {
-          "win": 51.98,
-          "pick": 5.7,
-          "ban": 2.93
+          "win": 50.5,
+          "pick": 4.87,
+          "ban": 4.29
         }
       }
     },
@@ -1281,21 +1209,33 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10073.png",
       "stats": {
         "CN": {
-          "win": 51.96,
-          "pick": 2.08,
-          "ban": 0.52
+          "win": 54.28,
+          "pick": 1.96,
+          "ban": 0.48
         }
       }
     },
     {
-      "hero_id": "10056",
-      "name": "Jarvan IV",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10056.png",
+      "hero_id": "10049",
+      "name": "Shyvana",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10049.png",
       "stats": {
         "CN": {
-          "win": 52.75,
-          "pick": 7.02,
-          "ban": 1.14
+          "win": 53.9,
+          "pick": 8.48,
+          "ban": 2.36
+        }
+      }
+    },
+    {
+      "hero_id": "10135",
+      "name": "Lillia",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10135.png",
+      "stats": {
+        "CN": {
+          "win": 53.38,
+          "pick": 2.96,
+          "ban": 0.8
         }
       }
     },
@@ -1305,81 +1245,45 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10151.png",
       "stats": {
         "CN": {
-          "win": 51.56,
-          "pick": 5.32,
-          "ban": 78.02
+          "win": 52.67,
+          "pick": 5.38,
+          "ban": 77.87
         }
       }
     },
     {
-      "hero_id": "10072",
-      "name": "Graves",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10072.png",
+      "hero_id": "10004",
+      "name": "Amumu",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10004.png",
       "stats": {
         "CN": {
-          "win": 51.01,
-          "pick": 8.43,
-          "ban": 1.54
+          "win": 55.97,
+          "pick": 3.59,
+          "ban": 0.25
         }
       }
     },
     {
-      "hero_id": "10050",
-      "name": "Vi",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10050.png",
+      "hero_id": "10128",
+      "name": "Talon",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10128.png",
       "stats": {
         "CN": {
-          "win": 50.8,
-          "pick": 4.28,
-          "ban": 0.58
+          "win": 52.99,
+          "pick": 4.57,
+          "ban": 4.69
         }
       }
     },
     {
-      "hero_id": "10131",
-      "name": "Warwick",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10131.png",
+      "hero_id": "10005",
+      "name": "Kayn",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10005.png",
       "stats": {
         "CN": {
-          "win": 52.79,
-          "pick": 2.52,
-          "ban": 0.44
-        }
-      }
-    },
-    {
-      "hero_id": "10016",
-      "name": "Xin Zhao",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10016.png",
-      "stats": {
-        "CN": {
-          "win": 50.27,
-          "pick": 8.97,
-          "ban": 2.56
-        }
-      }
-    },
-    {
-      "hero_id": "10017",
-      "name": "Kha'Zix",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10017.png",
-      "stats": {
-        "CN": {
-          "win": 49.7,
-          "pick": 6.43,
-          "ban": 0.89
-        }
-      }
-    },
-    {
-      "hero_id": "10133",
-      "name": "Fiddlesticks",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10133.png",
-      "stats": {
-        "CN": {
-          "win": 52.64,
-          "pick": 1.88,
-          "ban": 0.86
+          "win": 51.65,
+          "pick": 5.5,
+          "ban": 2.85
         }
       }
     },
@@ -1389,69 +1293,45 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10008.png",
       "stats": {
         "CN": {
-          "win": 57.58,
-          "pick": 2.28,
-          "ban": 2.12
+          "win": 55.16,
+          "pick": 2.25,
+          "ban": 2.26
         }
       }
     },
     {
-      "hero_id": "10057",
-      "name": "Viego",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10057.png",
+      "hero_id": "10064",
+      "name": "Rammus",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10064.png",
       "stats": {
         "CN": {
-          "win": 48.87,
-          "pick": 8.81,
-          "ban": 4.66
+          "win": 55.45,
+          "pick": 4.65,
+          "ban": 8.38
         }
       }
     },
     {
-      "hero_id": "10006",
-      "name": "Rengar",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10006.png",
+      "hero_id": "10056",
+      "name": "Jarvan IV",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10056.png",
       "stats": {
         "CN": {
-          "win": 52.07,
-          "pick": 2.45,
-          "ban": 2.9
+          "win": 52.36,
+          "pick": 7.0,
+          "ban": 1.13
         }
       }
     },
     {
-      "hero_id": "10070",
-      "name": "Master Yi",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10070.png",
+      "hero_id": "10072",
+      "name": "Graves",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10072.png",
       "stats": {
         "CN": {
-          "win": 48.13,
-          "pick": 17.18,
-          "ban": 41.42
-        }
-      }
-    },
-    {
-      "hero_id": "10029",
-      "name": "Evelynn",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10029.png",
-      "stats": {
-        "CN": {
-          "win": 51.47,
-          "pick": 2.24,
-          "ban": 1.02
-        }
-      }
-    },
-    {
-      "hero_id": "10019",
-      "name": "Hecarim",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10019.png",
-      "stats": {
-        "CN": {
-          "win": 54.16,
-          "pick": 2.98,
-          "ban": 2.34
+          "win": 50.87,
+          "pick": 8.44,
+          "ban": 1.72
         }
       }
     },
@@ -1461,9 +1341,129 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10084.png",
       "stats": {
         "CN": {
-          "win": 55.19,
-          "pick": 2.91,
-          "ban": 9.1
+          "win": 55.55,
+          "pick": 2.96,
+          "ban": 9.27
+        }
+      }
+    },
+    {
+      "hero_id": "10133",
+      "name": "Fiddlesticks",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10133.png",
+      "stats": {
+        "CN": {
+          "win": 52.4,
+          "pick": 1.88,
+          "ban": 0.8
+        }
+      }
+    },
+    {
+      "hero_id": "10070",
+      "name": "Master Yi",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10070.png",
+      "stats": {
+        "CN": {
+          "win": 49.34,
+          "pick": 17.03,
+          "ban": 41.32
+        }
+      }
+    },
+    {
+      "hero_id": "10050",
+      "name": "Vi",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10050.png",
+      "stats": {
+        "CN": {
+          "win": 49.08,
+          "pick": 4.27,
+          "ban": 0.65
+        }
+      }
+    },
+    {
+      "hero_id": "10057",
+      "name": "Viego",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10057.png",
+      "stats": {
+        "CN": {
+          "win": 48.84,
+          "pick": 8.55,
+          "ban": 4.62
+        }
+      }
+    },
+    {
+      "hero_id": "10017",
+      "name": "Kha'Zix",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10017.png",
+      "stats": {
+        "CN": {
+          "win": 49.71,
+          "pick": 6.56,
+          "ban": 0.91
+        }
+      }
+    },
+    {
+      "hero_id": "10006",
+      "name": "Rengar",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10006.png",
+      "stats": {
+        "CN": {
+          "win": 51.37,
+          "pick": 2.38,
+          "ban": 2.86
+        }
+      }
+    },
+    {
+      "hero_id": "10016",
+      "name": "Xin Zhao",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10016.png",
+      "stats": {
+        "CN": {
+          "win": 50.76,
+          "pick": 9.04,
+          "ban": 2.54
+        }
+      }
+    },
+    {
+      "hero_id": "10131",
+      "name": "Warwick",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10131.png",
+      "stats": {
+        "CN": {
+          "win": 53.69,
+          "pick": 2.68,
+          "ban": 0.54
+        }
+      }
+    },
+    {
+      "hero_id": "10029",
+      "name": "Evelynn",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10029.png",
+      "stats": {
+        "CN": {
+          "win": 49.98,
+          "pick": 2.25,
+          "ban": 1.04
+        }
+      }
+    },
+    {
+      "hero_id": "10019",
+      "name": "Hecarim",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10019.png",
+      "stats": {
+        "CN": {
+          "win": 54.74,
+          "pick": 3.04,
+          "ban": 2.46
         }
       }
     },
@@ -1473,9 +1473,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10076.png",
       "stats": {
         "CN": {
-          "win": 49.83,
-          "pick": 1.6,
-          "ban": 0.25
+          "win": 50.04,
+          "pick": 1.61,
+          "ban": 0.31
         }
       }
     },
@@ -1485,9 +1485,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10080.png",
       "stats": {
         "CN": {
-          "win": 51.14,
-          "pick": 1.49,
-          "ban": 1.23
+          "win": 52.85,
+          "pick": 1.46,
+          "ban": 1.11
         }
       }
     },
@@ -1497,9 +1497,33 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10100.png",
       "stats": {
         "CN": {
-          "win": 51.45,
-          "pick": 1.4,
-          "ban": 0.13
+          "win": 51.56,
+          "pick": 1.53,
+          "ban": 0.11
+        }
+      }
+    },
+    {
+      "hero_id": "10014",
+      "name": "Zoe",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10014.png",
+      "stats": {
+        "CN": {
+          "win": 53.06,
+          "pick": 1.28,
+          "ban": 0.47
+        }
+      }
+    },
+    {
+      "hero_id": "10089",
+      "name": "Gragas",
+      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10089.png",
+      "stats": {
+        "CN": {
+          "win": 52.22,
+          "pick": 1.11,
+          "ban": 0.09
         }
       }
     },
@@ -1509,9 +1533,9 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10096.png",
       "stats": {
         "CN": {
-          "win": 52.51,
-          "pick": 1.51,
-          "ban": 0.5
+          "win": 50.53,
+          "pick": 1.5,
+          "ban": 0.61
         }
       }
     },
@@ -1521,685 +1545,690 @@
       "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10105.png",
       "stats": {
         "CN": {
-          "win": 51.41,
-          "pick": 1.29,
-          "ban": 0.21
-        }
-      }
-    },
-    {
-      "hero_id": "10013",
-      "name": "Diana",
-      "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10013.png",
-      "stats": {
-        "CN": {
-          "win": 47.79,
-          "pick": 1.18,
-          "ban": 0.07
+          "win": 52.45,
+          "pick": 1.49,
+          "ban": 0.22
         }
       }
     }
   ],
   "statsByName": {
-    "Orianna": {
-      "win": 55.48,
-      "pick": 7.73,
-      "ban": 1.12
-    },
-    "Viktor": {
-      "win": 54.74,
-      "pick": 5.06,
-      "ban": 2.66
-    },
-    "Syndra": {
-      "win": 53.89,
-      "pick": 8.19,
-      "ban": 44.22
-    },
-    "Kassadin": {
-      "win": 53.46,
-      "pick": 3.1,
-      "ban": 1.85
-    },
-    "Twisted Fate": {
-      "win": 53.42,
-      "pick": 8.18,
-      "ban": 2.19
-    },
-    "Vladimir": {
-      "win": 53.07,
-      "pick": 5.19,
-      "ban": 5.27
-    },
-    "Galio": {
-      "win": 52.99,
-      "pick": 10.87,
-      "ban": 6.09
-    },
-    "Brand": {
-      "win": 52.4,
-      "pick": 9.67,
-      "ban": 16.94
-    },
-    "Jayce": {
-      "win": 52.29,
-      "pick": 5.02,
-      "ban": 10.47
-    },
-    "Lissandra": {
-      "win": 55.79,
-      "pick": 5.36,
-      "ban": 12.13
+    "Teemo": {
+      "win": 54.61,
+      "pick": 5.34,
+      "ban": 27.49
     },
     "Zyra": {
-      "win": 52.38,
-      "pick": 4.68,
-      "ban": 37.16
+      "win": 54.18,
+      "pick": 4.67,
+      "ban": 37.32
     },
-    "Ekko": {
-      "win": 55.72,
-      "pick": 4.28,
-      "ban": 1.18
-    },
-    "Teemo": {
-      "win": 52.74,
-      "pick": 5.31,
-      "ban": 27.32
-    },
-    "Kayle": {
-      "win": 51.38,
-      "pick": 3.12,
-      "ban": 0.72
+    "Viktor": {
+      "win": 54.07,
+      "pick": 5.02,
+      "ban": 2.66
     },
     "Morgana": {
-      "win": 52.15,
-      "pick": 7.09,
-      "ban": 44.78
+      "win": 53.59,
+      "pick": 7.04,
+      "ban": 45.19
     },
-    "Zed": {
-      "win": 52.98,
-      "pick": 5.36,
-      "ban": 4.56
+    "Syndra": {
+      "win": 53.45,
+      "pick": 8.14,
+      "ban": 44.2
     },
-    "Vex": {
-      "win": 50.78,
-      "pick": 2.19,
-      "ban": 1.28
+    "Nasus": {
+      "win": 53.25,
+      "pick": 12.03,
+      "ban": 4.71
+    },
+    "Brand": {
+      "win": 52.8,
+      "pick": 9.7,
+      "ban": 17.09
+    },
+    "Galio": {
+      "win": 52.7,
+      "pick": 10.85,
+      "ban": 6.13
+    },
+    "Orianna": {
+      "win": 52.51,
+      "pick": 8.19,
+      "ban": 1.08
     },
     "Aurora": {
-      "win": 51.22,
-      "pick": 4.05,
-      "ban": 4.86
+      "win": 52.0,
+      "pick": 4.11,
+      "ban": 4.96
     },
-    "Ziggs": {
-      "win": 50.13,
-      "pick": 6.25,
-      "ban": 4.93
+    "Zed": {
+      "win": 55.2,
+      "pick": 5.37,
+      "ban": 4.73
     },
-    "Kennen": {
-      "win": 53.99,
-      "pick": 2.96,
-      "ban": 1.61
+    "Kassadin": {
+      "win": 52.59,
+      "pick": 2.81,
+      "ban": 1.96
     },
-    "Ahri": {
-      "win": 51.1,
-      "pick": 7.86,
-      "ban": 1.29
-    },
-    "Veigar": {
-      "win": 50.88,
-      "pick": 12.51,
-      "ban": 21.79
-    },
-    "Ryze": {
-      "win": 49.59,
-      "pick": 2.69,
-      "ban": 2.03
-    },
-    "Zoe": {
-      "win": 51.98,
-      "pick": 1.26,
-      "ban": 0.53
-    },
-    "Lux": {
-      "win": 50.32,
-      "pick": 11.83,
-      "ban": 24.98
+    "Twisted Fate": {
+      "win": 51.68,
+      "pick": 8.29,
+      "ban": 2.41
     },
     "Aurelion Sol": {
-      "win": 50.33,
-      "pick": 7.25,
-      "ban": 2.61
-    },
-    "Akali": {
-      "win": 51.28,
-      "pick": 6.67,
-      "ban": 4.94
-    },
-    "Yasuo": {
-      "win": 48.83,
-      "pick": 13.41,
-      "ban": 14.46
-    },
-    "Katarina": {
-      "win": 50.78,
-      "pick": 1.89,
-      "ban": 1.51
-    },
-    "Fizz": {
-      "win": 51.79,
-      "pick": 5.07,
-      "ban": 15.39
+      "win": 51.62,
+      "pick": 7.22,
+      "ban": 2.6
     },
     "Swain": {
-      "win": 53.55,
+      "win": 52.03,
       "pick": 3.7,
-      "ban": 10.29
+      "ban": 10.59
     },
-    "Yone": {
-      "win": 50.86,
-      "pick": 5.54,
-      "ban": 8.69
+    "Lissandra": {
+      "win": 55.27,
+      "pick": 5.62,
+      "ban": 12.42
     },
-    "Seraphine": {
-      "win": 49.86,
-      "pick": 13.61,
-      "ban": 6.07
+    "Katarina": {
+      "win": 50.62,
+      "pick": 2.05,
+      "ban": 1.51
     },
-    "Irelia": {
-      "win": 50.38,
-      "pick": 1.91,
-      "ban": 1.83
+    "Akali": {
+      "win": 50.25,
+      "pick": 6.81,
+      "ban": 4.98
     },
-    "Heimerdinger": {
-      "win": 52.39,
-      "pick": 2.78,
-      "ban": 3.98
+    "Vladimir": {
+      "win": 50.21,
+      "pick": 4.69,
+      "ban": 5.27
     },
-    "Annie": {
-      "win": 51.52,
-      "pick": 2.87,
-      "ban": 0.64
-    },
-    "Smolder": {
-      "win": 55.19,
-      "pick": 15.74,
-      "ban": 16.92
-    },
-    "Shen": {
-      "win": 56.06,
-      "pick": 2.38,
-      "ban": 0.93
-    },
-    "Vayne": {
-      "win": 54.26,
-      "pick": 6.2,
-      "ban": 11.4
-    },
-    "Kalista": {
-      "win": 53.26,
-      "pick": 8.1,
+    "Fizz": {
+      "win": 53.09,
+      "pick": 5.27,
       "ban": 15.18
     },
-    "Malphite": {
-      "win": 53.14,
-      "pick": 10.04,
-      "ban": 34.0
+    "Jayce": {
+      "win": 52.35,
+      "pick": 5.05,
+      "ban": 10.15
+    },
+    "Ekko": {
+      "win": 52.3,
+      "pick": 4.28,
+      "ban": 1.1
+    },
+    "Kennen": {
+      "win": 52.22,
+      "pick": 2.9,
+      "ban": 1.53
+    },
+    "Vex": {
+      "win": 51.45,
+      "pick": 2.09,
+      "ban": 1.18
+    },
+    "Veigar": {
+      "win": 50.76,
+      "pick": 12.44,
+      "ban": 21.84
+    },
+    "Ahri": {
+      "win": 51.64,
+      "pick": 7.7,
+      "ban": 1.33
+    },
+    "Kayle": {
+      "win": 50.25,
+      "pick": 3.17,
+      "ban": 0.8
+    },
+    "Ziggs": {
+      "win": 49.03,
+      "pick": 6.16,
+      "ban": 4.82
+    },
+    "Ryze": {
+      "win": 49.07,
+      "pick": 2.58,
+      "ban": 2.06
+    },
+    "Lux": {
+      "win": 51.02,
+      "pick": 11.85,
+      "ban": 24.94
+    },
+    "Diana": {
+      "win": 48.87,
+      "pick": 1.34,
+      "ban": 0.69
+    },
+    "Yasuo": {
+      "win": 48.43,
+      "pick": 13.46,
+      "ban": 14.16
+    },
+    "Yone": {
+      "win": 50.44,
+      "pick": 5.56,
+      "ban": 8.33
+    },
+    "Annie": {
+      "win": 53.83,
+      "pick": 2.8,
+      "ban": 0.6
+    },
+    "Irelia": {
+      "win": 50.09,
+      "pick": 1.92,
+      "ban": 1.84
+    },
+    "Heimerdinger": {
+      "win": 48.72,
+      "pick": 2.83,
+      "ban": 3.74
+    },
+    "Seraphine": {
+      "win": 49.65,
+      "pick": 13.12,
+      "ban": 5.9
+    },
+    "Shen": {
+      "win": 57.71,
+      "pick": 2.36,
+      "ban": 0.9
+    },
+    "Smolder": {
+      "win": 54.81,
+      "pick": 15.58,
+      "ban": 17.33
     },
     "Jax": {
-      "win": 52.87,
-      "pick": 4.76,
-      "ban": 1.91
+      "win": 53.31,
+      "pick": 4.83,
+      "ban": 1.8
     },
-    "Sion": {
-      "win": 52.48,
-      "pick": 2.68,
-      "ban": 0.37
+    "Kalista": {
+      "win": 53.28,
+      "pick": 8.21,
+      "ban": 15.2
     },
     "Sett": {
-      "win": 51.77,
-      "pick": 9.13,
-      "ban": 2.54
+      "win": 55.68,
+      "pick": 8.92,
+      "ban": 2.39
+    },
+    "Vayne": {
+      "win": 51.75,
+      "pick": 6.28,
+      "ban": 11.53
+    },
+    "Camille": {
+      "win": 51.6,
+      "pick": 4.75,
+      "ban": 0.37
     },
     "Darius": {
-      "win": 51.73,
-      "pick": 19.1,
-      "ban": 16.34
+      "win": 53.05,
+      "pick": 18.83,
+      "ban": 16.78
+    },
+    "Olaf": {
+      "win": 53.04,
+      "pick": 1.62,
+      "ban": 2.19
+    },
+    "Gnar": {
+      "win": 51.13,
+      "pick": 3.9,
+      "ban": 0.79
     },
     "Fiora": {
-      "win": 51.49,
-      "pick": 4.65,
-      "ban": 1.26
+      "win": 51.1,
+      "pick": 4.55,
+      "ban": 1.16
     },
-    "Dr. Mundo": {
-      "win": 51.72,
-      "pick": 6.09,
-      "ban": 4.29
+    "Aatrox": {
+      "win": 51.65,
+      "pick": 9.64,
+      "ban": 19.81
     },
     "Garen": {
       "win": 51.23,
-      "pick": 16.0,
-      "ban": 4.04
-    },
-    "Olaf": {
-      "win": 52.74,
-      "pick": 1.6,
-      "ban": 1.95
+      "pick": 16.35,
+      "ban": 4.02
     },
     "Ambessa": {
-      "win": 53.2,
-      "pick": 4.22,
-      "ban": 3.74
-    },
-    "Gwen": {
-      "win": 53.04,
-      "pick": 4.1,
-      "ban": 6.62
-    },
-    "Camille": {
-      "win": 50.37,
-      "pick": 4.79,
-      "ban": 0.36
-    },
-    "Mordekaiser": {
-      "win": 51.49,
-      "pick": 12.96,
-      "ban": 37.94
+      "win": 51.46,
+      "pick": 4.16,
+      "ban": 3.86
     },
     "Volibear": {
-      "win": 50.13,
-      "pick": 6.66,
-      "ban": 11.37
+      "win": 50.95,
+      "pick": 6.84,
+      "ban": 11.25
     },
-    "Gnar": {
-      "win": 50.91,
-      "pick": 3.84,
-      "ban": 0.82
+    "Gwen": {
+      "win": 52.38,
+      "pick": 3.98,
+      "ban": 6.78
     },
-    "Aatrox": {
-      "win": 51.15,
-      "pick": 9.41,
-      "ban": 20.12
+    "Mordekaiser": {
+      "win": 51.53,
+      "pick": 12.96,
+      "ban": 38.01
     },
-    "Riven": {
-      "win": 51.0,
-      "pick": 2.95,
-      "ban": 1.63
-    },
-    "Rumble": {
-      "win": 49.88,
-      "pick": 1.71,
-      "ban": 0.66
-    },
-    "Renekton": {
-      "win": 49.25,
-      "pick": 4.85,
-      "ban": 2.14
-    },
-    "Nasus": {
-      "win": 50.67,
-      "pick": 11.86,
-      "ban": 4.42
+    "Dr. Mundo": {
+      "win": 51.7,
+      "pick": 6.09,
+      "ban": 4.3
     },
     "Urgot": {
-      "win": 48.71,
-      "pick": 3.79,
-      "ban": 2.42
+      "win": 49.54,
+      "pick": 3.86,
+      "ban": 2.48
     },
-    "Tryndamere": {
-      "win": 49.28,
-      "pick": 9.44,
-      "ban": 27.48
+    "Riven": {
+      "win": 51.15,
+      "pick": 2.9,
+      "ban": 1.73
     },
-    "Pantheon": {
-      "win": 51.68,
-      "pick": 6.57,
-      "ban": 4.5
+    "Sion": {
+      "win": 49.33,
+      "pick": 2.66,
+      "ban": 0.41
     },
-    "Xayah": {
-      "win": 53.88,
-      "pick": 6.66,
-      "ban": 0.75
+    "Malphite": {
+      "win": 51.61,
+      "pick": 10.24,
+      "ban": 33.65
     },
-    "Twitch": {
-      "win": 52.45,
-      "pick": 7.75,
-      "ban": 3.58
+    "Rumble": {
+      "win": 51.1,
+      "pick": 1.8,
+      "ban": 0.57
     },
-    "Varus": {
-      "win": 51.87,
-      "pick": 4.96,
-      "ban": 1.09
-    },
-    "Jhin": {
-      "win": 51.43,
-      "pick": 13.8,
-      "ban": 1.19
-    },
-    "Ashe": {
-      "win": 51.42,
-      "pick": 8.32,
-      "ban": 0.65
-    },
-    "Sivir": {
-      "win": 51.67,
-      "pick": 9.51,
-      "ban": 0.33
-    },
-    "Samira": {
-      "win": 51.0,
-      "pick": 9.44,
-      "ban": 8.28
-    },
-    "Ezreal": {
-      "win": 51.69,
-      "pick": 21.86,
-      "ban": 3.19
-    },
-    "Kai'Sa": {
-      "win": 50.91,
-      "pick": 20.72,
-      "ban": 2.18
-    },
-    "Caitlyn": {
-      "win": 50.65,
-      "pick": 19.6,
-      "ban": 6.12
-    },
-    "Lucian": {
-      "win": 49.71,
-      "pick": 5.37,
-      "ban": 0.53
-    },
-    "Jinx": {
-      "win": 49.51,
-      "pick": 12.04,
-      "ban": 2.32
-    },
-    "Miss Fortune": {
-      "win": 50.14,
-      "pick": 16.9,
-      "ban": 2.38
-    },
-    "Tristana": {
-      "win": 50.56,
-      "pick": 10.36,
-      "ban": 0.78
-    },
-    "Draven": {
-      "win": 48.9,
-      "pick": 11.05,
-      "ban": 15.29
-    },
-    "Corki": {
-      "win": 52.74,
-      "pick": 3.1,
-      "ban": 0.11
-    },
-    "Zeri": {
-      "win": 51.22,
-      "pick": 1.67,
-      "ban": 0.13
-    },
-    "Braum": {
-      "win": 53.97,
-      "pick": 5.77,
-      "ban": 3.24
-    },
-    "Thresh": {
-      "win": 53.18,
-      "pick": 17.35,
-      "ban": 19.16
-    },
-    "Soraka": {
-      "win": 52.55,
-      "pick": 4.96,
+    "Renekton": {
+      "win": 49.68,
+      "pick": 4.79,
       "ban": 2.2
     },
-    "Lulu": {
-      "win": 52.29,
-      "pick": 13.67,
-      "ban": 20.22
+    "Pantheon": {
+      "win": 50.74,
+      "pick": 6.5,
+      "ban": 4.29
     },
-    "Karma": {
-      "win": 52.14,
-      "pick": 7.49,
-      "ban": 0.63
+    "Tryndamere": {
+      "win": 49.94,
+      "pick": 9.28,
+      "ban": 28.27
+    },
+    "Samira": {
+      "win": 53.65,
+      "pick": 9.31,
+      "ban": 8.41
+    },
+    "Ezreal": {
+      "win": 51.89,
+      "pick": 22.62,
+      "ban": 3.49
+    },
+    "Xayah": {
+      "win": 51.8,
+      "pick": 6.4,
+      "ban": 0.79
+    },
+    "Corki": {
+      "win": 51.62,
+      "pick": 3.2,
+      "ban": 0.12
+    },
+    "Jhin": {
+      "win": 51.26,
+      "pick": 13.72,
+      "ban": 1.16
+    },
+    "Kai'Sa": {
+      "win": 51.2,
+      "pick": 20.26,
+      "ban": 2.34
+    },
+    "Ashe": {
+      "win": 51.88,
+      "pick": 8.49,
+      "ban": 0.71
+    },
+    "Varus": {
+      "win": 51.02,
+      "pick": 5.01,
+      "ban": 1.08
+    },
+    "Caitlyn": {
+      "win": 50.45,
+      "pick": 19.25,
+      "ban": 6.23
+    },
+    "Twitch": {
+      "win": 50.4,
+      "pick": 7.7,
+      "ban": 3.58
+    },
+    "Sivir": {
+      "win": 51.49,
+      "pick": 9.66,
+      "ban": 0.31
+    },
+    "Lucian": {
+      "win": 49.93,
+      "pick": 5.23,
+      "ban": 0.44
+    },
+    "Tristana": {
+      "win": 50.26,
+      "pick": 10.59,
+      "ban": 0.81
+    },
+    "Jinx": {
+      "win": 49.61,
+      "pick": 12.04,
+      "ban": 2.29
+    },
+    "Miss Fortune": {
+      "win": 49.96,
+      "pick": 16.74,
+      "ban": 2.47
+    },
+    "Zeri": {
+      "win": 50.39,
+      "pick": 1.57,
+      "ban": 0.14
+    },
+    "Draven": {
+      "win": 49.33,
+      "pick": 11.12,
+      "ban": 15.13
+    },
+    "Thresh": {
+      "win": 53.6,
+      "pick": 17.53,
+      "ban": 18.96
     },
     "Rell": {
-      "win": 52.0,
-      "pick": 3.3,
-      "ban": 1.5
+      "win": 53.18,
+      "pick": 3.26,
+      "ban": 1.45
     },
-    "Leona": {
-      "win": 51.42,
-      "pick": 11.36,
-      "ban": 10.19
-    },
-    "Nautilus": {
-      "win": 50.83,
-      "pick": 14.8,
-      "ban": 8.29
-    },
-    "Rakan": {
-      "win": 50.68,
-      "pick": 4.91,
-      "ban": 0.96
+    "Braum": {
+      "win": 53.87,
+      "pick": 5.86,
+      "ban": 3.24
     },
     "Maokai": {
-      "win": 51.18,
-      "pick": 5.67,
-      "ban": 1.25
+      "win": 51.88,
+      "pick": 5.78,
+      "ban": 1.16
     },
-    "Blitzcrank": {
-      "win": 50.51,
-      "pick": 10.05,
-      "ban": 8.25
-    },
-    "Senna": {
-      "win": 51.44,
-      "pick": 6.5,
-      "ban": 2.53
-    },
-    "Sona": {
-      "win": 53.49,
-      "pick": 6.55,
-      "ban": 0.86
-    },
-    "Yuumi": {
-      "win": 49.29,
-      "pick": 9.29,
-      "ban": 39.97
-    },
-    "Nami": {
-      "win": 51.56,
-      "pick": 5.58,
-      "ban": 0.63
-    },
-    "Pyke": {
-      "win": 50.48,
-      "pick": 4.94,
-      "ban": 4.42
+    "Karma": {
+      "win": 51.15,
+      "pick": 7.24,
+      "ban": 0.58
     },
     "Janna": {
-      "win": 51.45,
-      "pick": 3.44,
-      "ban": 0.47
+      "win": 51.15,
+      "pick": 3.5,
+      "ban": 0.44
     },
     "Alistar": {
-      "win": 49.08,
-      "pick": 4.51,
-      "ban": 1.71
+      "win": 50.61,
+      "pick": 4.55,
+      "ban": 1.59
+    },
+    "Leona": {
+      "win": 50.98,
+      "pick": 11.35,
+      "ban": 10.15
+    },
+    "Senna": {
+      "win": 52.14,
+      "pick": 6.4,
+      "ban": 2.56
+    },
+    "Nami": {
+      "win": 50.62,
+      "pick": 5.54,
+      "ban": 0.57
+    },
+    "Nautilus": {
+      "win": 50.43,
+      "pick": 15.22,
+      "ban": 8.37
+    },
+    "Lulu": {
+      "win": 50.68,
+      "pick": 13.35,
+      "ban": 19.92
+    },
+    "Soraka": {
+      "win": 50.77,
+      "pick": 4.97,
+      "ban": 2.01
+    },
+    "Blitzcrank": {
+      "win": 50.12,
+      "pick": 10.4,
+      "ban": 8.52
+    },
+    "Rakan": {
+      "win": 52.43,
+      "pick": 4.89,
+      "ban": 1.06
+    },
+    "Ornn": {
+      "win": 52.12,
+      "pick": 2.3,
+      "ban": 0.81
+    },
+    "Sona": {
+      "win": 54.61,
+      "pick": 6.39,
+      "ban": 0.89
     },
     "Milio": {
       "win": 48.47,
-      "pick": 3.67,
-      "ban": 3.95
+      "pick": 3.53,
+      "ban": 3.96
     },
-    "Ornn": {
-      "win": 51.61,
-      "pick": 2.28,
-      "ban": 0.84
+    "Yuumi": {
+      "win": 48.46,
+      "pick": 9.33,
+      "ban": 39.73
     },
-    "Shyvana": {
-      "win": 55.19,
-      "pick": 8.38,
-      "ban": 2.13
-    },
-    "Talon": {
-      "win": 54.58,
-      "pick": 4.63,
-      "ban": 4.59
-    },
-    "Rammus": {
-      "win": 55.23,
-      "pick": 4.67,
-      "ban": 8.52
-    },
-    "Lillia": {
-      "win": 54.05,
-      "pick": 2.79,
-      "ban": 0.89
-    },
-    "Amumu": {
-      "win": 56.03,
-      "pick": 3.55,
-      "ban": 0.23
-    },
-    "Kayn": {
-      "win": 51.98,
-      "pick": 5.7,
-      "ban": 2.93
+    "Pyke": {
+      "win": 50.5,
+      "pick": 4.87,
+      "ban": 4.29
     },
     "Kindred": {
-      "win": 51.96,
-      "pick": 2.08,
-      "ban": 0.52
+      "win": 54.28,
+      "pick": 1.96,
+      "ban": 0.48
     },
-    "Jarvan IV": {
-      "win": 52.75,
-      "pick": 7.02,
-      "ban": 1.14
+    "Shyvana": {
+      "win": 53.9,
+      "pick": 8.48,
+      "ban": 2.36
+    },
+    "Lillia": {
+      "win": 53.38,
+      "pick": 2.96,
+      "ban": 0.8
     },
     "Nocturne": {
-      "win": 51.56,
-      "pick": 5.32,
-      "ban": 78.02
+      "win": 52.67,
+      "pick": 5.38,
+      "ban": 77.87
     },
-    "Graves": {
-      "win": 51.01,
-      "pick": 8.43,
-      "ban": 1.54
-    },
-    "Vi": {
-      "win": 50.8,
-      "pick": 4.28,
-      "ban": 0.58
-    },
-    "Warwick": {
-      "win": 52.79,
-      "pick": 2.52,
-      "ban": 0.44
-    },
-    "Xin Zhao": {
-      "win": 50.27,
-      "pick": 8.97,
-      "ban": 2.56
-    },
-    "Kha'Zix": {
-      "win": 49.7,
-      "pick": 6.43,
-      "ban": 0.89
-    },
-    "Fiddlesticks": {
-      "win": 52.64,
-      "pick": 1.88,
-      "ban": 0.86
-    },
-    "Nunu & Willump": {
-      "win": 57.58,
-      "pick": 2.28,
-      "ban": 2.12
-    },
-    "Viego": {
-      "win": 48.87,
-      "pick": 8.81,
-      "ban": 4.66
-    },
-    "Rengar": {
-      "win": 52.07,
-      "pick": 2.45,
-      "ban": 2.9
-    },
-    "Master Yi": {
-      "win": 48.13,
-      "pick": 17.18,
-      "ban": 41.42
-    },
-    "Evelynn": {
-      "win": 51.47,
-      "pick": 2.24,
-      "ban": 1.02
-    },
-    "Hecarim": {
-      "win": 54.16,
-      "pick": 2.98,
-      "ban": 2.34
-    },
-    "Nidalee": {
-      "win": 55.19,
-      "pick": 2.91,
-      "ban": 9.1
-    },
-    "Poppy": {
-      "win": 49.83,
-      "pick": 1.6,
+    "Amumu": {
+      "win": 55.97,
+      "pick": 3.59,
       "ban": 0.25
     },
+    "Talon": {
+      "win": 52.99,
+      "pick": 4.57,
+      "ban": 4.69
+    },
+    "Kayn": {
+      "win": 51.65,
+      "pick": 5.5,
+      "ban": 2.85
+    },
+    "Nunu & Willump": {
+      "win": 55.16,
+      "pick": 2.25,
+      "ban": 2.26
+    },
+    "Rammus": {
+      "win": 55.45,
+      "pick": 4.65,
+      "ban": 8.38
+    },
+    "Jarvan IV": {
+      "win": 52.36,
+      "pick": 7.0,
+      "ban": 1.13
+    },
+    "Graves": {
+      "win": 50.87,
+      "pick": 8.44,
+      "ban": 1.72
+    },
+    "Nidalee": {
+      "win": 55.55,
+      "pick": 2.96,
+      "ban": 9.27
+    },
+    "Fiddlesticks": {
+      "win": 52.4,
+      "pick": 1.88,
+      "ban": 0.8
+    },
+    "Master Yi": {
+      "win": 49.34,
+      "pick": 17.03,
+      "ban": 41.32
+    },
+    "Vi": {
+      "win": 49.08,
+      "pick": 4.27,
+      "ban": 0.65
+    },
+    "Viego": {
+      "win": 48.84,
+      "pick": 8.55,
+      "ban": 4.62
+    },
+    "Kha'Zix": {
+      "win": 49.71,
+      "pick": 6.56,
+      "ban": 0.91
+    },
+    "Rengar": {
+      "win": 51.37,
+      "pick": 2.38,
+      "ban": 2.86
+    },
+    "Xin Zhao": {
+      "win": 50.76,
+      "pick": 9.04,
+      "ban": 2.54
+    },
+    "Warwick": {
+      "win": 53.69,
+      "pick": 2.68,
+      "ban": 0.54
+    },
+    "Evelynn": {
+      "win": 49.98,
+      "pick": 2.25,
+      "ban": 1.04
+    },
+    "Hecarim": {
+      "win": 54.74,
+      "pick": 3.04,
+      "ban": 2.46
+    },
+    "Poppy": {
+      "win": 50.04,
+      "pick": 1.61,
+      "ban": 0.31
+    },
     "Zilean": {
-      "win": 51.14,
-      "pick": 1.49,
-      "ban": 1.23
+      "win": 52.85,
+      "pick": 1.46,
+      "ban": 1.11
     },
     "Akshan": {
-      "win": 51.45,
-      "pick": 1.4,
-      "ban": 0.13
+      "win": 51.56,
+      "pick": 1.53,
+      "ban": 0.11
+    },
+    "Zoe": {
+      "win": 53.06,
+      "pick": 1.28,
+      "ban": 0.47
+    },
+    "Gragas": {
+      "win": 52.22,
+      "pick": 1.11,
+      "ban": 0.09
     },
     "Singed": {
-      "win": 52.51,
-      "pick": 1.51,
-      "ban": 0.5
+      "win": 50.53,
+      "pick": 1.5,
+      "ban": 0.61
     },
     "Bard": {
-      "win": 51.41,
-      "pick": 1.29,
-      "ban": 0.21
-    },
-    "Diana": {
-      "win": 47.79,
-      "pick": 1.18,
-      "ban": 0.07
+      "win": 52.45,
+      "pick": 1.49,
+      "ban": 0.22
     }
   },
   "debug": {
     "hero_list_total": 144,
     "hero_list_version": "7.3",
     "hero_list_fileTime": "2026-12-03 15:39:51",
-    "rank_rows_found": 902,
-    "wr_written": 128,
+    "rank_rows_found": 904,
+    "wr_written": 129,
     "missing_en_name_from_poster": 0,
-    "filtered_not_in_wr_list": 98,
+    "filtered_not_in_wr_list": 99,
     "sample_written": [
       {
-        "hero_id": "10012",
-        "name": "Orianna",
-        "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10012.png",
+        "hero_id": "10046",
+        "name": "Teemo",
+        "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10046.png",
         "stats": {
           "CN": {
-            "win": 55.48,
-            "pick": 7.73,
-            "ban": 1.12
+            "win": 54.61,
+            "pick": 5.34,
+            "ban": 27.49
+          }
+        }
+      },
+      {
+        "hero_id": "10063",
+        "name": "Zyra",
+        "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10063.png",
+        "stats": {
+          "CN": {
+            "win": 54.18,
+            "pick": 4.67,
+            "ban": 37.32
           }
         }
       },
@@ -2209,9 +2238,21 @@
         "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10144.png",
         "stats": {
           "CN": {
-            "win": 54.74,
-            "pick": 5.06,
+            "win": 54.07,
+            "pick": 5.02,
             "ban": 2.66
+          }
+        }
+      },
+      {
+        "hero_id": "10028",
+        "name": "Morgana",
+        "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10028.png",
+        "stats": {
+          "CN": {
+            "win": 53.59,
+            "pick": 7.04,
+            "ban": 45.19
           }
         }
       },
@@ -2221,33 +2262,9 @@
         "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10024.png",
         "stats": {
           "CN": {
-            "win": 53.89,
-            "pick": 8.19,
-            "ban": 44.22
-          }
-        }
-      },
-      {
-        "hero_id": "10103",
-        "name": "Kassadin",
-        "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10103.png",
-        "stats": {
-          "CN": {
-            "win": 53.46,
-            "pick": 3.1,
-            "ban": 1.85
-          }
-        }
-      },
-      {
-        "hero_id": "10025",
-        "name": "Twisted Fate",
-        "icon": "https://game.gtimg.cn/images/lgamem/act/lrlib/img/HeadIcon/H_S_10025.png",
-        "stats": {
-          "CN": {
-            "win": 53.42,
-            "pick": 8.18,
-            "ban": 2.19
+            "win": 53.45,
+            "pick": 8.14,
+            "ban": 44.2
           }
         }
       }
